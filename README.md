@@ -48,12 +48,12 @@ Total: **4,692** lines of code across **18** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 1 | 0 | 0 | 1 | 0 | 13 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 1 | 0 | 0 | 1 | 0 | 13 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for netventory lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:37:59Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:32:58Z._
